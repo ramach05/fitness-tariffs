@@ -7,7 +7,7 @@
 [![Live demo](https://img.shields.io/badge/demo-open-brightgreen)](https://ramach05.github.io/fitness-tariffs/)
 
 **Live demo:** [ramach05.github.io/fitness-tariffs](https://ramach05.github.io/fitness-tariffs/)
-Tariffs come from a real test API, and the promo timer restarts on every visit.
+Tariffs come from a test API, and the promo timer restarts on every visit. If the API is unavailable, a saved snapshot of the tariffs is shown.
 
 A gym membership landing page: a live promo countdown, tariff cards fetched
 from an API with the recommended plan pinned first, terms consent and a
