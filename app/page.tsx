@@ -98,14 +98,14 @@ const Home = () => {
                 <picture className="absolute inset-0 z-0 block">
                   <source
                     media="(max-width: 640px)"
-                    srcSet="/images/hero-sm.svg"
+                    srcSet="images/hero-sm.svg"
                   />
                   <source
                     media="(max-width: 1024px)"
-                    srcSet="/images/hero-md.svg"
+                    srcSet="images/hero-md.svg"
                   />
                   <img
-                    src="/images/hero-lg.svg"
+                    src="images/hero-lg.svg"
                     alt="Мужчина демонстрирует спортивную форму"
                     className="h-full w-full object-bottom"
                   />

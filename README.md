@@ -4,6 +4,10 @@
 
 [![CI](https://github.com/ramach05/fitness-tariffs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ramach05/fitness-tariffs/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Live demo](https://img.shields.io/badge/demo-open-brightgreen)](https://ramach05.github.io/fitness-tariffs/)
+
+**Live demo:** [ramach05.github.io/fitness-tariffs](https://ramach05.github.io/fitness-tariffs/)
+Tariffs come from a real test API, and the promo timer restarts on every visit.
 
 A gym membership landing page: a live promo countdown, tariff cards fetched
 from an API with the recommended plan pinned first, terms consent and a

@@ -4,6 +4,10 @@
 
 [![CI](https://github.com/ramach05/fitness-tariffs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ramach05/fitness-tariffs/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Демо](https://img.shields.io/badge/%D0%B4%D0%B5%D0%BC%D0%BE-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C-brightgreen)](https://ramach05.github.io/fitness-tariffs/)
+
+**Живое демо:** [ramach05.github.io/fitness-tariffs](https://ramach05.github.io/fitness-tariffs/)
+Тарифы подтягиваются с реального тестового API, таймер акции стартует заново при каждом заходе.
 
 
 Лендинг выбора абонемента: таймер акции в шапке, карточки тарифов с ценой и скидкой, согласие с офертой и кнопка покупки.
